@@ -1,0 +1,26 @@
+# Image Gallery
+
+## About the Project
+This project is an Image Gallery created as part of my CodeAlpha Frontend Development Internship.
+
+It displays multiple images in an attractive grid layout. Users can click on an image to view it in a larger size.
+
+## Technologies Used
+- HTML
+- CSS
+- JavaScript
+
+## Features
+- Responsive image gallery
+- Attractive grid layout
+- Hover effects
+- Enlarge images on click
+- Close image preview
+
+## Project Files
+- index.html
+- style.css
+- script.js
+
+## Created By
+Zehna Eshal Khan
