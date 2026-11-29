@@ -1,0 +1,19 @@
+CodeAlpha Task 2 - Calculator
+
+## About the Project
+This is a basic calculator created as part of my CodeAlpha Frontend Development Internship.
+
+## Technologies Used
+- HTML
+- CSS
+- JavaScript
+
+## Features
+- Addition, subtraction, multiplication and division
+- Percentage calculation
+- Clear and delete buttons
+- Keyboard support
+- Simple and responsive design
+
+## How to Run
+Open the index.html file in a web browser.
